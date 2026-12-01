@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kryteria zbieżności szeregów</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Analiza matematyczna · test interaktywny</p>
+        <h1>Badanie kryteriów szeregów</h1>
+        <p class="subtitle">12 pytań o kryteria zbieżności i rozbieżności szeregów liczbowych.</p>
+      </div>
+      <div class="progress-card" aria-label="Postęp testu">
+        <span id="progressText">0 / 12</span>
+        <div class="progress-track"><div id="progressBar"></div></div>
+      </div>
+    </header>
+
+    <form id="quizForm" novalidate>
+      <div id="questions"></div>
+      <div class="actions">
+        <button id="submitButton" type="submit" class="primary">Sprawdź odpowiedzi</button>
+        <button id="restartButton" type="button" class="secondary" hidden>Rozpocznij od nowa</button>
+      </div>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden></section>
+  </main>
+</body>
+</html>
